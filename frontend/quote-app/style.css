@@ -1,0 +1,76 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+
+    background-color: rgb(141 141 141);
+    color: white;
+}
+
+.quote-card {
+    /*positionering*/
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    /*design*/
+    background-color: rgb(0 0 0 / 0.59);
+    box-shadow: 1px 1px gray;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+main {
+    /*positionering*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+    /*design*/
+}
+
+.is-favorite {
+    /*design*/
+    border: 2px solid gold;
+}
+
+.dark-mode {
+    background-color: #1e1e2e;
+    color: white;
+}
+
+.dark-mode .quote-card {
+    /*design*/
+    background-color: #343449;
+    color: white;
+}
+
+#favorite-star {
+
+    position: absolute;
+    top: 17px;
+    right: 22px;
+}
+
+.is-favorite #favorite-star {
+
+    color: gold;
+}
+
+button:hover {
+    cursor: pointer;
+    box-shadow: 1px 1px 5px 2px #1e1e2e;
+    transform: scale(1.05);
+}
+
+button:focus-visible {
+
+    outline: 2px solid blue;
+    outline-offset: 3px;
+}
