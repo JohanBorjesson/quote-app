@@ -20,7 +20,6 @@ fetch('quotes.json')
         displayRandomQuote();
     });
 
-
 function getRandomQuote() {
     const index = Math.floor(Math.random() * quotes.length)
     return quotes[index];
